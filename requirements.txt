@@ -1,0 +1,2 @@
+# Task 1 uses only the Python standard library (sqlite3, hashlib, difflib, json)
+# No third-party packages are required.
